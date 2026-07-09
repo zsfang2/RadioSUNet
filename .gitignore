@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+checkpoints/
+results/
+logs/
+*.log
+
+.env
+.venv/
+venv/
+# Model and experiment artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+# Local scratch outputs
+output/
+outputs/
+runs/
+wandb/
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+data/
+artifacts/
